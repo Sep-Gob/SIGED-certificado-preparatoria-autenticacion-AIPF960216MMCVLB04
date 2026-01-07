@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AIPF960216MMCVLB04
+AIPF960216MMCVLB04
